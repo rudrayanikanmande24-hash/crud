@@ -1,0 +1,9 @@
+
+<div class="row">
+    
+@for(post of  _postService .postsSignal(); track (post.postId || post.postId || $index)){
+ <div class="col-md-4 mb-4">
+    <app-post-card [postObj]="post"></app-post-card>
+ </div>
+}
+</div>

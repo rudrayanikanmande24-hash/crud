@@ -1,0 +1,22 @@
+
+<mat-card class="h-100 justify-content-between">
+    <mat-card-header>
+        <mat-card-title>
+            {{postObj.title}}
+        </mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+        <p class="m-0">
+            {{postObj.body}}
+        </p>
+    </mat-card-content>
+    <mat-card-actions class="justify-content-center">
+                 <button
+  mat-button
+  color="primary"
+  [routerLink]="['/posts', postObj.postId || postObj.postId]"
+>
+  View More
+</button>
+    </mat-card-actions>
+</mat-card>
